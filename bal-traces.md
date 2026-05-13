@@ -293,7 +293,7 @@ This specification maps to the [Cross-Client Execution Metrics](https://hackmd.i
 
 ## 8. BAL-Specific Configuration
 
-Clients SHOULD support these additional options (beyond the base tracing configuration in [general-traces.md](./general-traces.md#63-configuration)):
+Clients SHOULD support these additional options (beyond the base tracing configuration in [general-traces.md](./general-traces.md#93-configuration)):
 
 | Option | Default | Description |
 |--------|---------|-------------|
@@ -347,7 +347,7 @@ Implementations can be validated against this checklist:
       "attributes": [
         {"key": "service.name", "value": {"stringValue": "geth"}},
         {"key": "service.version", "value": {"stringValue": "1.14.0"}},
-        {"key": "deployment.environment", "value": {"stringValue": "mainnet"}},
+        {"key": "ethereum.network", "value": {"stringValue": "mainnet"}},
         {"key": "ethereum.chain.id", "value": {"intValue": "1"}}
       ]
     },
