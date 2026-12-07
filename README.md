@@ -8,6 +8,7 @@ Standardized [OpenTelemetry traces](general-traces.md) for Ethereum clients.
 |---------------|-------------|
 | [general-traces.md](general-traces.md) | General approach to standardizing Ethereum client tracing |
 | [bal-traces.md](bal-traces.md) | EIP-7928 Block-Level Access Lists tracing specification |
+| [frame-traces.md](frame-traces.md) | EIP-8141 Frame Transactions & PQ verification tracing specification |
 
 ## License
 
